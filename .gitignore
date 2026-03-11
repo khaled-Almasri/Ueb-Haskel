@@ -1,0 +1,28 @@
+# Build artifacts
+dist/
+build/
+.stack-work/
+
+# Haskell
+*.o
+*.hi
+*.chi
+*.chs.h
+*.prof
+*.aux
+*.hp
+
+# Executables
+*.exe
+*.app
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
